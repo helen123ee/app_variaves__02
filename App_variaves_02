@@ -1,0 +1,72 @@
+import React from "react";
+
+export default function App() {
+  const titulo = "Project 0023R";
+  const descricao =
+    "Sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet.";
+
+  const corFundo = "#f5f5f5";
+  const corPrimaria = "#3b82f6";
+  const corSecundaria = "#10b981";
+  const corTexto = "#1f2937";
+
+  const tamanhoTitulo = "text-xl";
+  const tamanhoTexto = "text-sm";
+
+  return (
+    <div
+      className="flex items-center justify-center min-h-screen"
+      style={{ backgroundColor: corFundo }}
+    >
+      <div className="w-80 bg-white rounded-3xl shadow-lg overflow-hidden">
+        <div
+          className="p-4 text-white"
+          style={{ backgroundColor: corPrimaria }}
+        >
+          <h2 className="font-semibold">Technology</h2>
+        </div>
+
+        <div className="p-4">
+          <h3
+            className={`font-bold ${tamanhoTitulo}`}
+            style={{ color: corTexto }}
+          >
+            {titulo}
+          </h3>
+
+          <p
+            className={`${tamanhoTexto} mt-2`}
+            style={{ color: corTexto }}
+          >
+            {descricao}
+          </p>
+
+          <div className="mt-4">
+            <div className="w-full h-3 bg-gray-200 rounded-full">
+              <div
+                className="h-3 rounded-full"
+                style={{ width: "60%", backgroundColor: corSecundaria }}
+              ></div>
+            </div>
+            <div className="flex justify-between text-xs mt-1 text-gray-500">
+              <span>$0</span>
+              <span>$110,000</span>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 gap-3 mt-6">
+            {[100, 50, 20, 10].map((valor) => (
+              <button
+                key={valor}
+                className="py-3 rounded-xl text-white font-semibold"
+                style={{ backgroundColor: corSecundaria }}
+              >
+                ${valor}
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
